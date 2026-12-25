@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A Christmas gift</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@300;400;600&family=Space+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ambient" aria-hidden="true"></div><div id="dim" aria-hidden="true"></div><div id="flash" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<section id="landing">
+  <p data-t="greeting"></p>
+  <h1 data-t="landingTitle"></h1>
+  <p data-t="landingSubtitle"></p>
+  <div class="gift" id="gift" aria-hidden="true"></div>
+  <button class="btn" id="open" data-t="openButton"></button>
+</section>
+<main id="main" hidden>
+  <section id="intro"><h2 data-t="introHeading" tabindex="-1" id="first"></h2><p class="hello" data-t="introHello"></p><p data-t="introduction"></p><dl id="phrases"></dl></section>
+  <section><h2 data-t="aboutHeading"></h2><div class="grid" id="compliments"></div></section>
+  <section><h2 data-t="memoriesHeading"></h2><div class="grid" id="memories"></div></section>
+  <section><h2 data-t="letterHeading"></h2>
+    <button class="envelope" id="envelope" aria-expanded="false" aria-controls="letter"><span class="scene" aria-hidden="true"><i class="back"></i><i class="paper"></i><i class="front"></i><i class="flap"></i><i class="seal">♡</i></span><span class="hint" data-t="envelopeLabel"></span></button>
+    <div class="stage"><div class="drift" aria-hidden="true"></div><article id="letter" hidden><p class="pre" data-t="letter"></p><p class="pre sign" data-t="signature"></p></article><div class="drift" aria-hidden="true"></div></div>
+  </section>
+  <section><h2 data-t="surpriseHeading"></h2>
+    <div class="gift" id="gift2" aria-hidden="true"></div>
+    <button class="btn" id="surprise" data-t="surpriseButton"></button>
+    <p class="pre reveal" id="final" data-t="finalMessage" hidden></p>
+  </section>
+  <section><h2 data-t="gameHeading"></h2><p data-t="gameIntro"></p><p id="score" role="status"></p><div id="arena"><canvas id="game" width="640" height="320" tabindex="0" aria-label="Block Rush game. Press space to jump."></canvas><button class="btn" id="start" data-t="gameStart"></button></div></section>
+  <section><h2 data-t="feedbackHeading"></h2><p data-t="feedbackQuestion"></p><div id="choices"></div><textarea id="reply" rows="3"></textarea><br><button class="btn" id="send" data-t="feedbackSend"></button><p id="sent" role="status"></p></section>
+  <footer><span class="star" aria-hidden="true">✦</span><h2 data-t="closingTitle"></h2><p class="craft" data-t="craftLine"></p><p class="pre signoff" data-t="closingText"></p>
+    <div class="base"><span data-t="footerMessage"></span><button id="egg" data-t="easterEggButton"></button><button id="top" data-t="topButton"></button></div><p id="eggMsg" role="status"></p></footer>
+</main>
+<div id="buddy" aria-hidden="true"><p data-t="idleMessage"></p><span class="man"><i class="hat"></i><i class="head"></i><i class="arm"></i><i class="belly"></i></span></div>
+<p id="caption" aria-hidden="true"></p>
+<aside id="player" class="away">
+  <p id="musicError" hidden></p>
+  <div class="bar"><img id="art" alt=""><span class="meta"><b id="song"></b><small id="artist"></small></span>
+  <button id="like" aria-label="Like" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 21C5 15 3 12 3 8.500A4.500 4.500 0 0 1 12 6a4.500 4.500 0 0 1 9 2.500C21 12 19 15 12 21z"/></svg></button><button id="play"></button><button id="expand" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 4h7v2H6v5H4zM20 20h-7v-2h5v-5h2z"/></svg></button></div>
+  <div class="track"><span id="time">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="Seek"><span id="length">0:00</span></div>
+</aside>
+<div id="stage" role="dialog" aria-modal="true" aria-label="Now playing" hidden><img id="veil" alt="">
+  <button id="close" aria-label="Close">✕</button>
+  <div class="now"><img id="big" alt=""><h3 id="song2"></h3><p id="artist2"></p><div id="slot"></div>
+    <div class="controls"><button id="back" aria-label="Back to start"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button><button id="play2"></button><button id="skip" aria-label="Skip 10 seconds"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 5l8 7-8 7zM13 5l8 7-8 7z"/></svg></button></div>
+    <label class="vol"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM16 8c3 2 3 6 0 8z"/></svg><input id="volume" type="range" min="0" max="1" step=".05" value=".8" aria-label="Volume"></label></div>
+  <ol id="lines"></ol>
+</div>
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

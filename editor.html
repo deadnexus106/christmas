@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gift editor</title>
+<style>
+body{font:15px system-ui;max-width:720px;margin:auto;padding:16px;background:#fbfaf9;color:#301c20}
+label{display:block;margin:10px 0}input:not([type=checkbox]),textarea,select{display:block;width:100%;box-sizing:border-box;font:inherit;padding:7px}
+fieldset{margin:12px 0;border:1px solid #c5ccd6;border-radius:8px;min-width:0}
+button{font:inherit;padding:7px 12px;margin:3px;cursor:pointer}
+nav{position:sticky;top:0;background:#fbfaf9;padding:8px 0;border-bottom:2px solid #7c1020}
+</style>
+</head>
+<body>
+<h1>Gift editor</h1>
+<p>This is not a secure or private page. Drafts stay in this browser only. To update the published site, download <code>content.js</code> and upload it to GitHub.</p>
+<nav><button id="preview">Save and preview</button><button id="js">Download content.js</button><button id="json">Export JSON</button>
+<label>Import JSON <input type="file" id="import" accept=".json"></label><button id="reset">Discard draft</button><span id="status" role="status"></span></nav>
+<div id="form"></div>
+<script src="content.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>
