@@ -1,4 +1,4 @@
-# A Christmas gift for Adwita
+# A Christmas gift for her
 
 ## Run it
 Double-click `index.html`. For the most reliable music and preview, run a local server in this folder:
